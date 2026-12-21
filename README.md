@@ -270,4 +270,4 @@ pip install -r requirements.txt
 ## 11. Nhóm thực hiện
 
 **Nhóm 6** — Đại học Bách khoa Hà Nội, Trường Cơ khí (học phần Kỹ thuật lập trình — Cơ điện tử):
-**Đào Công Đạt**, **Nguyễn Văn Kiên**.
+**Đào Công Đạt**.
