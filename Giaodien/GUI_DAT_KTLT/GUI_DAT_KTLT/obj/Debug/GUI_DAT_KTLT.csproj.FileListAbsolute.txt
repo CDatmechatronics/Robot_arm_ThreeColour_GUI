@@ -1,0 +1,4 @@
+C:\Users\Admin\Downloads\Tai lieu HUST\KTLT CDT\Giaodien\GUI_DAT_KTLT\GUI_DAT_KTLT\obj\Debug\GUI_DAT_KTLT.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\Tai lieu HUST\KTLT CDT\Giaodien\GUI_DAT_KTLT\GUI_DAT_KTLT\obj\Debug\GUI_DAT_KTLT.Properties.Resources.resources
+C:\Users\Admin\Downloads\Tai lieu HUST\KTLT CDT\Giaodien\GUI_DAT_KTLT\GUI_DAT_KTLT\obj\Debug\GUI_DAT_KTLT.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\Tai lieu HUST\KTLT CDT\Giaodien\GUI_DAT_KTLT\GUI_DAT_KTLT\obj\Debug\GUI_DAT_KTLT.csproj.CoreCompileInputs.cache

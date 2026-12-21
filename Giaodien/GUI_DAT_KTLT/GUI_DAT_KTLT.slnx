@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="GUI_DAT_KTLT/GUI_DAT_KTLT.csproj" Id="ed2b4e41-9545-408e-94ac-771a4516a212">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
